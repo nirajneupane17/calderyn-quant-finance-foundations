@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qfound"
+version = "0.1.0"
+description = "Reference implementations for the Calderyn Institute Quantitative Finance Foundations course"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Niraj Neupane"}]
+dependencies = ["numpy", "pandas", "scipy"]
+
+[project.optional-dependencies]
+dev = ["pytest", "matplotlib", "jupyterlab"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
